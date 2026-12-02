@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/GEMSProject/mlruns/411525592003706602/bd1a9acd9f0e4c3aa8fa4c03284aa7c4/artifacts
+end_time: 1796202339844
+entry_point_name: ''
+experiment_id: '411525592003706602'
+lifecycle_stage: active
+run_id: bd1a9acd9f0e4c3aa8fa4c03284aa7c4
+run_name: LogisticRegression_fold_1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796202310150
+status: 3
+tags: []
+user_id: voltsy

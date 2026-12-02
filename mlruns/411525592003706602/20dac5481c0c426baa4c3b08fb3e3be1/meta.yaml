@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/GEMSProject/mlruns/411525592003706602/20dac5481c0c426baa4c3b08fb3e3be1/artifacts
+end_time: 1796202552794
+entry_point_name: ''
+experiment_id: '411525592003706602'
+lifecycle_stage: active
+run_id: 20dac5481c0c426baa4c3b08fb3e3be1
+run_name: LightGBM_fold_1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796202486801
+status: 3
+tags: []
+user_id: voltsy

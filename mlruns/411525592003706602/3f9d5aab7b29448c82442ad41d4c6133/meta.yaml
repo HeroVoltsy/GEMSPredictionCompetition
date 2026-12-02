@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/GEMSProject/mlruns/411525592003706602/3f9d5aab7b29448c82442ad41d4c6133/artifacts
+end_time: 1796146306469
+entry_point_name: ''
+experiment_id: '411525592003706602'
+lifecycle_stage: active
+run_id: 3f9d5aab7b29448c82442ad41d4c6133
+run_name: spatial_cv_diagnostics
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796146306261
+status: 3
+tags: []
+user_id: voltsy

@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/GEMSProject/mlruns/411525592003706602/84d78e7492f4460693e81ee4f1738487/artifacts
+end_time: 1796141806771
+entry_point_name: ''
+experiment_id: '411525592003706602'
+lifecycle_stage: active
+run_id: 84d78e7492f4460693e81ee4f1738487
+run_name: RidgeLogistic_fold_1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796141778822
+status: 3
+tags: []
+user_id: voltsy

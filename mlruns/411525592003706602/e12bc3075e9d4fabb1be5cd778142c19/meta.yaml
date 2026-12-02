@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/GEMSProject/mlruns/411525592003706602/e12bc3075e9d4fabb1be5cd778142c19/artifacts
+end_time: 1796144467346
+entry_point_name: ''
+experiment_id: '411525592003706602'
+lifecycle_stage: active
+run_id: e12bc3075e9d4fabb1be5cd778142c19
+run_name: XGBoost_fold_1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796144386655
+status: 3
+tags: []
+user_id: voltsy

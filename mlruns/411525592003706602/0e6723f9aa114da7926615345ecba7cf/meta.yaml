@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/GEMSProject/mlruns/411525592003706602/0e6723f9aa114da7926615345ecba7cf/artifacts
+end_time: 1796202423747
+entry_point_name: ''
+experiment_id: '411525592003706602'
+lifecycle_stage: active
+run_id: 0e6723f9aa114da7926615345ecba7cf
+run_name: AdaBoost_fold_1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796202369906
+status: 3
+tags: []
+user_id: voltsy

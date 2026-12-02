@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/GEMSProject/mlruns/411525592003706602/404ca431b11148d2ac14a7333457a3da/artifacts
+end_time: 1796142893125
+entry_point_name: ''
+experiment_id: '411525592003706602'
+lifecycle_stage: active
+run_id: 404ca431b11148d2ac14a7333457a3da
+run_name: RandomForest_fold_1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796141809357
+status: 3
+tags: []
+user_id: voltsy

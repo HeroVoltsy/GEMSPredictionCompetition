@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/GEMSProject/mlruns/411525592003706602/ddd974317c5a42a0ac231fbcb0519b66/artifacts
+end_time: 1796202646843
+entry_point_name: ''
+experiment_id: '411525592003706602'
+lifecycle_stage: active
+run_id: ddd974317c5a42a0ac231fbcb0519b66
+run_name: CatBoost_fold_1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796202553078
+status: 3
+tags: []
+user_id: voltsy
